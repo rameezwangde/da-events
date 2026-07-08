@@ -10,6 +10,13 @@ import {
   ArrowRight
 } from 'lucide-react';
 
+import img1 from '../assets/images/portfolio/portfolio-1.jpg';
+import img2 from '../assets/images/portfolio/portfolio-2.jpg';
+import img3 from '../assets/images/portfolio/portfolio-3.jpg';
+import img4 from '../assets/images/portfolio/portfolio-4.jpg';
+import img5 from '../assets/images/portfolio/portfolio-5.jpg';
+import img6 from '../assets/images/portfolio/portfolio-6.jpg';
+
 const services = [
   { 
     id: 1, 
@@ -17,7 +24,7 @@ const services = [
     description: 'Curating magical moments for your special day with elegant decor and seamless coordination.', 
     icon: Heart, 
     color: '#ff2d55',
-    image: 'https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=2070&auto=format&fit=crop'
+    image: img1
   },
   { 
     id: 2, 
@@ -25,7 +32,7 @@ const services = [
     description: 'Professional and impactful events tailored to elevate your brand presence.', 
     icon: Briefcase, 
     color: '#3b82f6',
-    image: 'https://images.unsplash.com/photo-1505373877841-8d25f7d46678?q=80&w=2000&auto=format&fit=crop'
+    image: img2
   },
   { 
     id: 3, 
@@ -33,7 +40,7 @@ const services = [
     description: 'Fun, vibrant, and unforgettable birthday celebrations for all ages.', 
     icon: PartyPopper, 
     color: '#10b981',
-    image: 'https://images.unsplash.com/photo-1530103862676-de8892bf309c?q=80&w=2000&auto=format&fit=crop'
+    image: img3
   },
   { 
     id: 4, 
@@ -41,7 +48,7 @@ const services = [
     description: 'State-of-the-art stage setups and dynamic lighting to transform any venue.', 
     icon: Lightbulb, 
     color: '#f59e0b',
-    image: 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=2070&auto=format&fit=crop'
+    image: img4
   },
   { 
     id: 5, 
@@ -49,7 +56,7 @@ const services = [
     description: 'Bringing top-tier talent and entertainment to make your event spectacular.', 
     icon: Music, 
     color: '#8b5cf6',
-    image: 'https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?q=80&w=2070&auto=format&fit=crop'
+    image: img5
   },
   { 
     id: 6, 
@@ -57,7 +64,7 @@ const services = [
     description: 'Creative and engaging activations that connect your brand with the audience.', 
     icon: Megaphone, 
     color: '#ec4899',
-    image: 'https://images.unsplash.com/photo-1540317580384-e5d43616b9aa?q=80&w=2000&auto=format&fit=crop'
+    image: img6
   },
 ];
 
